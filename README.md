@@ -40,3 +40,11 @@ build/浮光监控.app/Contents/MacOS/FloatMonitor --diagnose
 ## 打包发布
 
 运行 `./package.sh`，脚本会在独立的 `build/release-work.*` 下编译、运行自测，生成带 Applications 快捷方式的压缩 DMG 和 SHA-256 校验文件，并只读挂载检验包内应用签名、架构与版本。产物位于 `build/releases/`，不进入 Git。
+
+## 许可证
+
+本项目原创源码与文档采用 [MIT + NO CLAUDE License（MITNC-1.0）](LICENSE)，SPDX 标识为 `LicenseRef-MITNC-1.0`。许可证依据[上游 v1.0 正式文本](https://github.com/the-shop/mitnc/blob/v1.0/LICENSE)，仅替换版权持有人。
+
+这是基于 MIT 的自定义 **source-available（源码可见）** 许可证，并非标准 MIT 或 OSI 认可的开源许可证。受排除的主体、用途及独立第三方使用的条件详见 [LICENSE 第 2 节](LICENSE)。它并不一概禁止独立第三方为其自身非 Anthropic 目的选用相关工具。
+
+此许可证仅适用于本项目有权授权的原创内容，不改变第三方币种图标、商标、系统框架及其他第三方内容的原有法律权利与许可；这些第三方内容不因本许可证而被重新授权。
