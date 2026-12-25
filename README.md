@@ -43,8 +43,10 @@ build/浮光监控.app/Contents/MacOS/FloatMonitor --diagnose
 
 ## 许可证
 
-本项目原创源码与文档采用 [MIT + NO CLAUDE License（MITNC-1.0）](LICENSE)，SPDX 标识为 `LicenseRef-MITNC-1.0`。许可证依据[上游 v1.0 正式文本](https://github.com/the-shop/mitnc/blob/v1.0/LICENSE)，仅替换版权持有人。
+本项目原创源码与文档采用 [MIT + No Capture License（MITNC-1.1）](LICENSE)，SPDX 标识为 `LicenseRef-MITNC-1.1`。采用[上游 v1.1 正式文本](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)，仅替换版权持有人。NC 在此表示 No Capture，并非 Creative Commons 的 NonCommercial。非排除主体可在遵守许可条件的前提下使用、修改、分发及商用。
 
-这是基于 MIT 的自定义 **source-available（源码可见）** 许可证，并非标准 MIT 或 OSI 认可的开源许可证。受排除的主体、用途及独立第三方使用的条件详见 [LICENSE 第 2 节](LICENSE)。它并不一概禁止独立第三方为其自身非 Anthropic 目的选用相关工具。
+本许可证是基于 MIT 的 **source-available（源码可见）** 自定义许可证，而非标准 MIT 或 OSI 认可的开源许可证。v1.1 按行为而非固定公司名单界定排除主体：对利用公开第三方作品训练或委托训练通用 AI 模型的受控集团，如其对公众的合法研究施加不对称限制或对前沿能力实施不对称 VIP 门槛，则适用第 2 节的排除与权利保留；具体定义、适用范围、例外、安全港、善意交易及恢复条件以 [LICENSE](LICENSE) 为准。
 
-此许可证仅适用于本项目有权授权的原创内容，不改变第三方币种图标、商标、系统框架及其他第三方内容的原有法律权利与许可；这些第三方内容不因本许可证而被重新授权。
+符合条件的独立用户仍可为自身非排除目的使用第三方 AI 工具；该服务仅可在第 2(d) 节约定的临时推理、短暂缓存及法定日志范围内处理，不因此获准将作品留存或用于训练等其他排除用途。
+
+本次更新仅适用于当前版本，不追溯改变已经按 MITNC-1.0 获得的副本的既有许可。此许可证只适用于本项目有权授权的原创内容，不改变第三方币种图标、商标、系统框架及其他第三方内容的原有权利与许可；这些内容不因本许可证而被重新授权。
